@@ -16,10 +16,10 @@ A tabletop robot that helps students practice job interviews out loud, with no i
 Teaching a speech model to focus on the words that matter in a spoken command. On combinations it had never heard, accuracy rose from 38% to 67% in one test and from 33% to 57% in another. This was a team project of three. I built the model, training and evaluation, and ran all 80 training runs.
 
 **[Parking occupancy study](https://github.com/guptadhruv-dev/parking-occupancy-supervision-study)** · PyTorch, CLIP, ResNet-18<br>
-How many labeled photos does a parking camera need before it works at a new lot? About 100 of each kind gets you to 92.7% accuracy. The study covers 493,654 image crops, and it turned up labeling mistakes in a decade-old benchmark.
+How many labeled photos does it take to tell an empty parking space from a full one? About 100 of each gets you to 92.7% accuracy. A classmate and I tested it on 493,654 image crops, and found labeling mistakes in a decade-old benchmark along the way.
 
 **[Permutation-invariant vision](https://github.com/guptadhruv-dev/permutation-invariant-vision)** · PyTorch<br>
-What happens to an image model when you shuffle the picture? A classmate and I compared nine models to find out.
+Cut a picture into squares, shuffle them, and most image models fall apart. A classmate and I built nine models and found designs that score exactly the same either way.
 
 **[Optical music recognition](https://github.com/guptadhruv-dev/optical-music-recognition)** · NumPy, Pillow<br>
 Reads notes from scanned sheet music, built from scratch without a computer vision library.
