@@ -1,7 +1,5 @@
 # Hi, I'm Dhruv
 
-I write in Python to pay the bills, but I dream in Rust.
-
 I build data pipelines, backend systems and machine learning projects. I'm finishing an M.S. in Data Science at Indiana University Bloomington, and I'm **available for full-time roles from June 1, 2027**.
 
 [Website](https://www.guptadhruv.dev) · [LinkedIn](https://www.linkedin.com/in/guptadhruv-dev) · [Email](mailto:connect@guptadhruv.dev)
@@ -14,7 +12,7 @@ Private dictation for the Mac. Press a shortcut, talk, and your words appear whe
 **[HR-D2](https://github.com/guptadhruv-dev/hr-d2)** · Python, asyncio, Swift, MLX · in progress<br>
 A tabletop robot that helps students practice job interviews out loud, with no internet connection. It asks questions based on your résumé, listens, follows up and writes a coaching report. Full interviews already run on a Mac, and I'm now getting it working on the robot itself.
 
-**Attention-Augmented Fine-Tuning (AAFT)** · PyTorch, Hugging Face, LoRA<br>
+**[Attention-Augmented Fine-Tuning](https://github.com/guptadhruv-dev/aaft-spoken-intent)** · PyTorch, Hugging Face, LoRA<br>
 Teaching a speech model to focus on the words that matter in a spoken command. On combinations it had never heard, accuracy rose from 38% to 67% in one test and from 33% to 57% in another. This was a team project of three. I built the model, training and evaluation, and ran all 80 training runs.
 
 **[Parking occupancy study](https://github.com/guptadhruv-dev/parking-occupancy-supervision-study)** · PyTorch, CLIP, ResNet-18<br>
